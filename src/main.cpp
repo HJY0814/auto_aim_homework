@@ -96,7 +96,7 @@ int main(int argc, char *argv[]) {
         camera = new io::Camera(config_path);
     }
 
-    double armor_distance = 0.210; // 车体中心到装甲板中心的距离，单位：米
+    double armor_distance = 0.210;
 
     cv::Mat img;
     while (!exiter.exit()) {
