@@ -1,0 +1,6 @@
+build/
+records/
+patterns/
+logs/
+.idea/
+cmake-build-debug/
